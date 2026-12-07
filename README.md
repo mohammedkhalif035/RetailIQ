@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # RetailIQ — Retail Sales Intelligence
 
 **Version:** v1.0.0 (baseline release)
