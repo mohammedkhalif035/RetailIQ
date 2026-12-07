@@ -1,0 +1,21 @@
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+
+# Python environments and caches
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local source data (download separately; see data/README.md)
+data/*.xlsx
+
+# Runtime logs and temporary outputs
+*.log
+logs/
+*.tmp
+.DS_Store
+Thumbs.db

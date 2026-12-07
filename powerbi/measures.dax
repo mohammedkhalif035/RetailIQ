@@ -1,0 +1,18 @@
+-- Create these measures in Power BI after loading mart.vw_monthly_sales
+Gross Sales = SUM('vw_monthly_sales'[gross_sales])
+
+Net Revenue = SUM('vw_monthly_sales'[net_revenue])
+
+Returns Value = SUM('vw_monthly_sales'[returns_value])
+
+Orders = SUM('vw_monthly_sales'[orders])
+
+Average Order Value = DIVIDE([Gross Sales], [Orders], 0)
+
+-- On product page:
+Units Sold = SUM('vw_product_performance'[units_sold])
+
+Product Returns Value = SUM('vw_product_performance'[returns_value])
+
+-- Customer page:
+Customer Net Revenue = SUM('vw_customer_performance'[net_revenue])
