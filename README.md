@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # RetailIQ — Retail Sales Intelligence
 
 **Version:** v1.0.0 (baseline release)
@@ -115,3 +116,6 @@ See [`docs/KNOWN_ISSUES.md`](docs/KNOWN_ISSUES.md) and the individual issue file
 ## Portfolio description
 
 Describe RetailIQ as an **end-to-end retail sales analytics prototype** using Python, SQL, PostgreSQL, Power BI, and Excel. Do not claim production deployment, live ingestion, incremental loading, actual profit analysis, or inventory management.
+=======
+# RetailIQ
+>>>>>>> 36511af995aea95e9d77dedd197ceef02e64c4e0
